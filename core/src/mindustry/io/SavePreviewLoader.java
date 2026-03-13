@@ -16,7 +16,7 @@ public class SavePreviewLoader extends TextureLoader{
         try{
             super.loadAsync(manager, fileName, file.sibling(file.nameWithoutExtension()), parameter);
         }catch(Exception e){
-            e.printStackTrace();
+            e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
             file.sibling(file.nameWithoutExtension()).delete();
         }
     }

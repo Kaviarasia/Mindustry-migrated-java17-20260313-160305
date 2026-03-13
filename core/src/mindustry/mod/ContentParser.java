@@ -1157,7 +1157,7 @@ public class ContentParser{
         try{
             Constructor<T> cons = type.getDeclaredConstructor();
             cons.setAccessible(true);
-            return cons.newInstance();
+            return cons.getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 8 → Target: Java 17;
         }catch(Exception e){
             throw new RuntimeException(e);
         }
@@ -1178,7 +1178,7 @@ public class ContentParser{
             Constructor<T> cons = type.getDeclaredConstructor();
             return () -> {
                 try{
-                    return cons.newInstance();
+                    return cons.getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 8 → Target: Java 17;
                 }catch(Exception e){
                     throw new RuntimeException(e);
                 }

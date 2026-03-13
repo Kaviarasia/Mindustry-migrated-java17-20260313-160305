@@ -201,7 +201,7 @@ public class LoadDialog extends BaseDialog{
                             control.saves.importSave(file);
                             rebuild();
                         }catch(IOException e){
-                            e.printStackTrace();
+                            e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                             ui.showException("@save.import.fail", e);
                         }
                     }

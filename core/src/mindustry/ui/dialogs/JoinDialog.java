@@ -586,7 +586,7 @@ public class JoinDialog extends BaseDialog{
     }
 
     public void connect(String ip, int port){
-        if(player.name.trim().isEmpty()){
+        if(player.name.isBlank()){
             ui.showInfo("@noname");
             return;
         }

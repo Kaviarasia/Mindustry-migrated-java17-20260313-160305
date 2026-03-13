@@ -7,7 +7,7 @@ import mindustry.annotations.Annotations.*;
 import mindustry.annotations.*;
 import mindustry.annotations.util.*;
 
-import javax.annotation.processing.*;
+import jakarta.annotation.processing.*;
 import javax.lang.model.element.*;
 import javax.lang.model.type.*;
 
@@ -135,7 +135,7 @@ public class StructProcess extends BaseProcessor{
 
                 JavaFile.builder(packageName, classBuilder.build()).build().writeTo(BaseProcessor.filer);
             }catch(IllegalArgumentException e){
-                e.printStackTrace();
+                e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                 err(e.getMessage(), elem);
             }
         }

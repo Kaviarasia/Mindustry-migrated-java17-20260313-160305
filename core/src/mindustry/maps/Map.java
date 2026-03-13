@@ -153,7 +153,7 @@ public class Map implements Comparable<Map>, Publishable{
     }
 
     public boolean hasTag(String name){
-        return tags.containsKey(name) && !tags.get(name).trim().isEmpty();
+        return tags.containsKey(name) && !tags.get(name).isBlank();
     }
 
     @Override

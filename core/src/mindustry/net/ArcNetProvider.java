@@ -286,7 +286,7 @@ public class ArcNetProvider implements NetProvider{
                     foundAddresses.add(packet.getAddress());
                 }catch(Exception e){
                     //don't crash when there's an error pinging a server or parsing data
-                    e.printStackTrace();
+                    e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                 }
             }
         }, () -> Core.app.post(done));

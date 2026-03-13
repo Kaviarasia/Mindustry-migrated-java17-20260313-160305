@@ -8,7 +8,7 @@ import mindustry.annotations.Annotations.*;
 import mindustry.annotations.*;
 import mindustry.annotations.util.*;
 
-import javax.annotation.processing.*;
+import jakarta.annotation.processing.*;
 import javax.lang.model.element.*;
 
 @SupportedAnnotationTypes("mindustry.annotations.Annotations.Load")

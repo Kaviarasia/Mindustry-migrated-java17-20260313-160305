@@ -86,7 +86,7 @@ public class MapPreviewLoader extends TextureLoader{
             Runnable inst = check;
             Events.run(Trigger.update, () -> check = inst);
         }catch(Exception e){
-            e.printStackTrace();
+            e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
         }
     }
 

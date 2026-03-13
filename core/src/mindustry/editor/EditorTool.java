@@ -271,7 +271,7 @@ public enum EditorTool{
                     //hack
                     stack = null;
                     System.gc();
-                    e.printStackTrace();
+                    e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                     stack = new IntSeq();
                 }
             }

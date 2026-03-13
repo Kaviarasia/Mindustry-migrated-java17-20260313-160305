@@ -12,7 +12,7 @@ import com.squareup.javapoet.*;
 import mindustry.annotations.Annotations.*;
 import mindustry.annotations.*;
 
-import javax.annotation.processing.*;
+import jakarta.annotation.processing.*;
 import javax.lang.model.*;
 import javax.lang.model.element.*;
 import java.util.*;

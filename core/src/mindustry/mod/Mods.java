@@ -1206,7 +1206,7 @@ public class Mods implements Loadable{
                 }
 
                 metas.put(main, meta);
-                mainMod = (Mod)main.getDeclaredConstructor().newInstance();
+                mainMod = (Mod)main.getDeclaredConstructor().getDeclaredConstructor().newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 8 → Target: Java 17;
             }else{
                 mainMod = null;
             }

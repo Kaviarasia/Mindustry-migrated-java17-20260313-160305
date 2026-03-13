@@ -89,7 +89,7 @@ public class CrashHandler{
                         Version.build = Strings.canParseInt(map.get("build")) ? Integer.parseInt(map.get("build")) : -1;
                     }
                 }catch(Throwable e){
-                    e.printStackTrace();
+                    e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                     Log.err("Failed to parse version.");
                 }
             }

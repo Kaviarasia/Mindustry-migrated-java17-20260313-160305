@@ -169,7 +169,7 @@ public class SettingsMenuDialog extends BaseDialog{
                             exportData(file);
                             ui.showInfo("@data.exported");
                         }catch(Exception e){
-                            e.printStackTrace();
+                            e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                             ui.showException(e);
                         }
                     });
@@ -187,7 +187,7 @@ public class SettingsMenuDialog extends BaseDialog{
                 }catch(IllegalArgumentException e){
                     ui.showErrorMessage("@data.invalid");
                 }catch(Exception e){
-                    e.printStackTrace();
+                    e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                     if(e.getMessage() == null || !e.getMessage().contains("too short")){
                         ui.showException(e);
                     }else{

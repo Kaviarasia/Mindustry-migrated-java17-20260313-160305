@@ -157,7 +157,7 @@ public class AndroidRhinoContext{
             try{
                 dex.writeTo(dexFile);
             }catch(IOException e){
-                e.printStackTrace();
+                e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
             }
             android.content.Context context = (android.content.Context)((AndroidApplication)Core.app);
             return new DexClassLoader(dexFile.getPath(), VERSION.SDK_INT >= 21 ? context.getCodeCacheDir().getPath() : context.getCacheDir().getAbsolutePath(), null, getParent()).loadClass(name);
@@ -169,7 +169,7 @@ public class AndroidRhinoContext{
                 try{
                     return new Dex(dexFile);
                 }catch(IOException e){
-                    e.printStackTrace();
+                    e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                 }
             }
             return null;

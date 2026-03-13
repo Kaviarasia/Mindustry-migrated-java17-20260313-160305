@@ -386,7 +386,7 @@ public final class FogControl implements CustomChunk{
                     //ignore, don't want to crash this thread
                 }catch(Exception e){
                     //log for debugging
-                    e.printStackTrace();
+                    e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                 }
             }
         }

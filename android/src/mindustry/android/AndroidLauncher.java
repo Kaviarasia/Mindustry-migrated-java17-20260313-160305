@@ -324,7 +324,7 @@ public class AndroidLauncher extends AndroidApplication{
                 }));
             }
         }catch(IOException e){
-            e.printStackTrace();
+            e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
         }
     }
 

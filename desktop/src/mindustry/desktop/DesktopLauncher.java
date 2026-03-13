@@ -278,7 +278,7 @@ public class DesktopLauncher extends ClientLauncher{
                         ui.join.connect("steam:" + id, port);
                     }catch(Exception e){
                         Log.err("Failed to parse steam lobby ID: @", e.getMessage());
-                        e.printStackTrace();
+                        e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                     }
                 }
             });
@@ -572,7 +572,7 @@ public class DesktopLauncher extends ClientLauncher{
                 new Rand(SVars.user.user.getSteamID().getAccountID()).nextBytes(result);
                 return new String(Base64Coder.encode(result));
             }catch(Exception e){
-                e.printStackTrace();
+                e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
             }
         }
 

@@ -52,7 +52,7 @@ public class BeControl{
 
                 self.copyTo(dest);
             }catch(Throwable e){
-                e.printStackTrace();
+                e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
             }
         }
     }
@@ -161,7 +161,7 @@ public class BeControl{
                     }),
                     Throwable::printStackTrace);
                 }catch(Exception e){
-                    e.printStackTrace();
+                    e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                 }
             }
             checkUpdates = false;

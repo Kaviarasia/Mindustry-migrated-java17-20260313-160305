@@ -47,7 +47,7 @@ public class Version{
                 build = Integer.parseInt(split[0]);
                 revision = Integer.parseInt(split[1]);
             }catch(Throwable e){
-                e.printStackTrace();
+                e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                 build = -1;
             }
         }else{

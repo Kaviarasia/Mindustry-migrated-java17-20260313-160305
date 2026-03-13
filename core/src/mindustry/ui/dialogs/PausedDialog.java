@@ -185,7 +185,7 @@ public class PausedDialog extends BaseDialog{
             try{
                 control.saves.getCurrent().save();
             }catch(Throwable e){
-                e.printStackTrace();
+                e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                 ui.showException("[accent]" + Core.bundle.get("savefail"), e);
             }
             logic.reset();

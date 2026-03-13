@@ -64,7 +64,7 @@ public class HostDialog extends BaseDialog{
         cont.add().width(65f);
 
         cont.button("@host", () -> {
-            if(Core.settings.getString("name").trim().isEmpty()){
+            if(Core.settings.getString("name").isBlank()){
                 ui.showInfo("@noname");
                 return;
             }

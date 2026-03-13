@@ -339,7 +339,7 @@ public class Maps{
             try{
                 return JsonIO.read(Seq.class, str);
             }catch(Throwable e){
-                e.printStackTrace();
+                e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                 return readFilters("");
             }
         }
@@ -387,7 +387,7 @@ public class Maps{
                 try{
                     readCache(map);
                 }catch(Exception e){
-                    e.printStackTrace();
+                    e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                     queueNewPreview(map);
                 }
             }else{
@@ -420,7 +420,7 @@ public class Maps{
                     map.previewFile().writePng(pix);
                     writeCache(map);
                 }catch(Exception e){
-                    e.printStackTrace();
+                    e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
                 }finally{
                     pix.dispose();
                 }
